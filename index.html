@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Smart Study Planner</h1>
+
+    <form id="task-form">
+      <input type="text" id="task-name" placeholder="Task name" required>
+      <input type="date" id="task-deadline" required>
+      <select id="task-priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="top-controls">
+      <input type="text" id="search-task" placeholder="🔍 Search tasks...">
+      <select id="filter-status">
+        <option value="all">All Statuses</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <select id="sort-by">
+        <option value="deadline">Sort by Deadline</option>
+        <option value="priority">Sort by Priority</option>
+      </select>
+    </div>
+
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+      <span id="progress-text">0% Completed</span>
+    </div>
+
+    <div id="task-list"></div>
+
+    <div class="chart-section">
+      <h2>📊 Task Overview</h2>
+      <canvas id="statusChart"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
