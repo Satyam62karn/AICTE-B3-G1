@@ -1,0 +1,146 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fb;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1, h2 {
+  text-align: center;
+  color: #333;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+form input, form select, form button {
+  padding: 10px;
+  font-size: 14px;
+}
+
+form button {
+  background: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.top-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.top-controls input, .top-controls select {
+  padding: 8px;
+  font-size: 14px;
+  flex: 1;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2f4f7;
+  padding: 12px 15px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.task.low {
+  border-left: 5px solid #2ecc71;
+}
+
+.task.medium {
+  border-left: 5px solid #f39c12;
+}
+
+.task.high {
+  border-left: 5px solid #e74c3c;
+}
+
+.task.overdue {
+  background: #f8d7da;
+}
+
+.task-info {
+  flex: 1;
+}
+
+.task-actions button {
+  margin-left: 6px;
+  padding: 6px 10px;
+  border: none;
+  background: #2d3436;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-actions button:hover {
+  background: #444;
+}
+
+.status-badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-left: 10px;
+  color: white;
+}
+
+.status-Pending {
+  background: #f39c12;
+}
+
+.status-In\ Progress {
+  background: #3498db;
+  color: black; /* Ensure text color is black */
+}
+
+.status-Completed {
+  background: #2ecc71;
+}
+
+#progress-container {
+  background: #e1e5ea;
+  height: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+#progress-bar {
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.3s ease-in-out;
+}
+
+#progress-text {
+  position: absolute;
+  right: 10px;
+  top: 0;
+  font-size: 12px;
+  color: #fff;
+  line-height: 20px;
+}
+
+.chart-section {
+  margin-top: 30px;
+}
